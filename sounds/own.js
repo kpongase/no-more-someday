@@ -1,0 +1,1 @@
+/* 2026 | 2027 / No More Someday | My Vision Board. All rights reserved. The organisers keep their rights under the contest rules. No other permission is given to copy, reuse, adapt or republish the code, pictures, sounds or words by any means, including AI tools. */media.recorded={};
